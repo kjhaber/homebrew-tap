@@ -5,13 +5,13 @@
 class Mpm < Formula
   desc "My Password Manager — encrypted secrets CLI/TUI"
   homepage "https://github.com/kjhaber/mpm"
-  version "0.1.3"
+  version "0.1.4"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kjhaber/mpm/releases/download/v0.1.3/mpm_0.1.3_darwin_amd64.tar.gz"
-      sha256 "a3f0bbb0c5d14e80446b23058fd5b8e280d4d902f865f5ec5995f3ac6102d1f2"
+      url "https://github.com/kjhaber/mpm/releases/download/v0.1.4/mpm_0.1.4_darwin_amd64.tar.gz"
+      sha256 "d195535f0308ba530d4fea22720e64496bc2a618a12e615aa3db04f88e960bb6"
 
       define_method(:install) do
         bin.install "mpm"
@@ -21,8 +21,8 @@ class Mpm < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kjhaber/mpm/releases/download/v0.1.3/mpm_0.1.3_darwin_arm64.tar.gz"
-      sha256 "215ae96a68a444338b1564d698d58370f9e41f8db0295f21af6e5b228d66463a"
+      url "https://github.com/kjhaber/mpm/releases/download/v0.1.4/mpm_0.1.4_darwin_arm64.tar.gz"
+      sha256 "a4e14ac7873f3880be79aa9d9b6e51fec04644a34ac1edf3317cba9d64106dfe"
 
       define_method(:install) do
         bin.install "mpm"
@@ -35,8 +35,8 @@ class Mpm < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kjhaber/mpm/releases/download/v0.1.3/mpm_0.1.3_linux_amd64.tar.gz"
-      sha256 "2a6d8e38125808057783c885797c18d2bb0c1c908775f490947e4bec50ca5032"
+      url "https://github.com/kjhaber/mpm/releases/download/v0.1.4/mpm_0.1.4_linux_amd64.tar.gz"
+      sha256 "4f594a93d9b480c8955881aefa6bb9481bc1e84f6500047a7147d010fea50241"
       define_method(:install) do
         bin.install "mpm"
         bash_completion.install "completions/mpm.bash"
@@ -45,8 +45,8 @@ class Mpm < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kjhaber/mpm/releases/download/v0.1.3/mpm_0.1.3_linux_arm64.tar.gz"
-      sha256 "39ce9d88a7dac60d5cbdc4ca6a1f143f89cf2781201c448214fc22e637f4b449"
+      url "https://github.com/kjhaber/mpm/releases/download/v0.1.4/mpm_0.1.4_linux_arm64.tar.gz"
+      sha256 "0685b494d0afecf4ee9a53826164bf865e410e1cd9b9b6a49d86ecae4d91e9d1"
       define_method(:install) do
         bin.install "mpm"
         bash_completion.install "completions/mpm.bash"
