@@ -5,13 +5,13 @@
 class Wn < Formula
   desc "What's Next — local task/work item tracker"
   homepage "https://github.com/kjhaber/wn"
-  version "0.7.2"
+  version "0.7.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kjhaber/wn/releases/download/v0.7.2/wn_0.7.2_darwin_amd64.tar.gz"
-      sha256 "81eb36ffa0a0ac4bb7936b026454a499ba79ded8b1abdd26b64343537f12d932"
+      url "https://github.com/kjhaber/wn/releases/download/v0.7.3/wn_0.7.3_darwin_amd64.tar.gz"
+      sha256 "52620a359eb46d395b8c2995690fe917325a785a40bcfe6816b9043608d7ff53"
 
       define_method(:install) do
         bin.install "wn"
@@ -21,8 +21,8 @@ class Wn < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kjhaber/wn/releases/download/v0.7.2/wn_0.7.2_darwin_arm64.tar.gz"
-      sha256 "5c4ecfdb32b8f954865dac9374096ededbd63d64b8868208b1e01d7543d46025"
+      url "https://github.com/kjhaber/wn/releases/download/v0.7.3/wn_0.7.3_darwin_arm64.tar.gz"
+      sha256 "8606e0ef67ee62a304d59d0baef0d6ac487cd276d6cb464d444edb43f6160df6"
 
       define_method(:install) do
         bin.install "wn"
@@ -35,8 +35,8 @@ class Wn < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kjhaber/wn/releases/download/v0.7.2/wn_0.7.2_linux_amd64.tar.gz"
-      sha256 "1a0b1f5d9a1a871a85a4d056286ffa6b3ae181fe5f438d6e3cde137081939ff9"
+      url "https://github.com/kjhaber/wn/releases/download/v0.7.3/wn_0.7.3_linux_amd64.tar.gz"
+      sha256 "924a08d8dc7f73263473a1dede2b9356254af71bb21621368c1aa619ef477fc2"
       define_method(:install) do
         bin.install "wn"
         bash_completion.install "completions/wn.bash"
@@ -45,8 +45,8 @@ class Wn < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kjhaber/wn/releases/download/v0.7.2/wn_0.7.2_linux_arm64.tar.gz"
-      sha256 "26a4d33b508b17d971cdbfa78c268269332bbbfa67f347047d0ad850a26021f8"
+      url "https://github.com/kjhaber/wn/releases/download/v0.7.3/wn_0.7.3_linux_arm64.tar.gz"
+      sha256 "1e09f1a6338e29322642f0e24fd92f0ba82cd57891a7e75ff20badf01689318d"
       define_method(:install) do
         bin.install "wn"
         bash_completion.install "completions/wn.bash"
